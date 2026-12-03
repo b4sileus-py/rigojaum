@@ -11,6 +11,6 @@ Uma corrida contra a calçada. Endless runner em pixel art: RigoJaum, cadeirante
 - **P**: pausa · **M**: som
 
 ## No celular
-Deite o celular. Toque na tela para o cavalinho (segure para pular mais alto); os botões ↓ e ← ficam no canto de baixo, e o II pausa.
+Funciona com o celular deitado ou em pé (em pé, é só virar o celular). Lado direito: em cima pula (segure para pular mais alto), embaixo abaixa. Lado esquerdo: dar grau. O II no canto pausa.
 
 Feito em TypeScript + Vite: publicado aqui já compilado.
