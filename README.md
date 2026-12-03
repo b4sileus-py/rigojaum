@@ -10,4 +10,7 @@ Uma corrida contra a calçada. Endless runner em pixel art: RigoJaum, cadeirante
 - **←**: dar grau
 - **P**: pausa · **M**: som
 
-Feito em HTML puro: também roda baixando a pasta e abrindo o `index.html` no navegador.
+## No celular
+Deite o celular. Toque na tela para o cavalinho (segure para pular mais alto); os botões ↓ e ← ficam no canto de baixo, e o II pausa.
+
+Feito em TypeScript + Vite: publicado aqui já compilado.
